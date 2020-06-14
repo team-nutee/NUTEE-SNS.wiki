@@ -1,7 +1,7 @@
 ## 즐겨찾기 목록 가져오기
 > Content-type : application/json
 ```http
-POST /api/user/login
+POST /sns/post
 ```
 ### (Request)
 
